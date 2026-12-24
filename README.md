@@ -73,7 +73,7 @@ What the paper says:
 
 - Supplementary list: "Supporting Information 28 Figure S2: Funnel plot for assessment of publication bias."
 - Methods 2.6: "Publication bias was assessed via Deeks′ funnel plot asymmetry test, with significance defined as p < 0.05."
-- Results 3.1: "Final inclusion: 85 studies were included (77 from the main search and eight studies added post hoc: five for African representation plus three community‐based studies)."
+- Methods 2.3: "Final inclusion: 85 studies were included (77 from the main search and eight studies added post hoc: five for African representation plus three community‐based studies)."
 - Results 3.6: "Egger′s test (small‐study effects; t = 2.89, p = 0.005)". Results: "Visual inspection of the funnel plot (Supporting Information 28: Figure S2) showed slight asymmetry, which was corroborated by Deeks′ funnel plot asymmetry test (p = 0.03), suggesting potential publication bias."
 - Methods 2.7: "All analyses were conducted using R 4.3.1 (packages: metafor and mada) and Stata 18.0." The PDF of Figure S2 was written by Matplotlib 3.10.9 (its metadata, `checks.py` item 1).
 - Data availability: "All datasets, code, and supporting information are available in the Open Science Framework (OSF) repository at https://osf.io/c8fhw/".
