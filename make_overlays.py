@@ -21,6 +21,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 PDF = HERE / "sources" / "HUMU-2026-9405486-s025.pdf"
 DOTS = HERE / "Human-Mutation-2026-PMC13309745-10.1155--humu--9405486-funnel-plot.csv"

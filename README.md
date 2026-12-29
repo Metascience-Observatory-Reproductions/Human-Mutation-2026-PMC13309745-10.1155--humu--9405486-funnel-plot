@@ -236,6 +236,7 @@ cover the rest of the reproduction.
 | `checks.py` | the supporting observations (needs SciPy) |
 | `file_S17_raw_data.csv` | File S17 of the paper (TP, FP, TN, FN per study), transcribed from `HUMU-2026-9405486-s004.xlsx` |
 | `make_overlays.py`, `overlays/` | the figure overlay above |
+| `fetch_sources.py` | downloads the published PDF that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `rngdetect_replay_kit/` | the `rngdetect` replay kit: `published_values.csv` (each matched value with its sheet and cell), `replay.py`, `replay.m` (MATLAB/Octave), and the `compare.csv` they write |
 
 ## Run
@@ -244,8 +245,8 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python extract_figure_points.py   # optional: rebuilds the CSV from sources/HUMU-2026-9405486-s025.pdf
-python make_overlays.py           # optional: redraws overlays/ (needs the same PDF)
+python extract_figure_points.py   # first downloads what it reads into sources/ (fetch_sources.py)
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
